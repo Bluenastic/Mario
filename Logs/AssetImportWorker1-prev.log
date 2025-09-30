@@ -1,0 +1,800 @@
+Using pre-set license
+Built from '2021.3/staging' branch; Version is '2021.3.40f1 (6fcab7dbbbc1) revision 7326391'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26100) 64bit CoreSingleLanguage' Language: 'en' Physical Memory: 7957 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\2021.3.40f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker1
+-projectPath
+D:/Project_Unity/SuperMarioBros
+-logFile
+Logs/AssetImportWorker1.log
+-srvPort
+63438
+Successfully changed project path to: D:/Project_Unity/SuperMarioBros
+D:/Project_Unity/SuperMarioBros
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [41824] Host "[IP] 192.168.89.1 [Port] 0 [Flags] 2 [Guid] 1515284510 [EditorId] 1515284510 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-NR4BOHBN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+
+Player connection [41824] Host "[IP] 192.168.89.1 [Port] 0 [Flags] 2 [Guid] 1515284510 [EditorId] 1515284510 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-NR4BOHBN) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+
+[Physics::Module] Initialized MultithreadedJobDispatcher with {0} workers.
+Refreshing native plugins compatible for Editor in 203.13 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2021.3.40f1 (6fcab7dbbbc1)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2021.3.40f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Project_Unity/SuperMarioBros/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Intel(R) Iris(R) Xe Graphics (ID=0x9a49)
+    Vendor:   Intel
+    VRAM:     3978 MB
+    Driver:   31.0.101.4502
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2021.3.40f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2021.3.40f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/2021.3.40f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56508
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2021.3.40f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.228781 seconds.
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 78.46 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  2.679 seconds
+Domain Reload Profiling:
+	ReloadAssembly (2680ms)
+		BeginReloadAssembly (531ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (0ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (2ms)
+		EndReloadAssembly (611ms)
+			LoadAssemblies (526ms)
+			RebuildTransferFunctionScriptingTraits (1ms)
+			SetupTypeCache (167ms)
+			ReleaseScriptCaches (0ms)
+			RebuildScriptCaches (49ms)
+			SetupLoadedEditorAssemblies (325ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (11ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (79ms)
+				BeforeProcessingInitializeOnLoad (3ms)
+				ProcessInitializeOnLoadAttributes (164ms)
+				ProcessInitializeOnLoadMethodAttributes (68ms)
+				AfterProcessingInitializeOnLoad (0ms)
+				EditorAssembliesLoaded (1ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (0ms)
+Platform modules already initialized, skipping
+Registering precompiled user dll's ...
+Registered in 0.012010 seconds.
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.91 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Package Manager log level set to [2]
+[Package Manager] Server::EnsureServerProcessIsRunning -- launch failed, reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Cannot connect to Unity Package Manager local server
+Mono: successfully reloaded assembly
+- Completed reload, in  3.121 seconds
+Domain Reload Profiling:
+	ReloadAssembly (3122ms)
+		BeginReloadAssembly (276ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (7ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (46ms)
+		EndReloadAssembly (2640ms)
+			LoadAssemblies (237ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (428ms)
+			ReleaseScriptCaches (1ms)
+			RebuildScriptCaches (66ms)
+			SetupLoadedEditorAssemblies (1946ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (19ms)
+				SetLoadedEditorAssemblies (1ms)
+				RefreshPlugins (1ms)
+				BeforeProcessingInitializeOnLoad (146ms)
+				ProcessInitializeOnLoadAttributes (1745ms)
+				ProcessInitializeOnLoadMethodAttributes (23ms)
+				AfterProcessingInitializeOnLoad (10ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (9ms)
+Platform modules already initialized, skipping
+========================================================================
+Worker process is ready to serve import requests
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.14 seconds
+Refreshing native plugins compatible for Editor in 0.47 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 2995 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 23 unused Assets / (46.8 KB). Loaded Objects now: 3454.
+Memory consumption went from 103.4 MB to 103.3 MB.
+Total: 8.001200 ms (FindLiveObjects: 0.689400 ms CreateObjectMapping: 0.433100 ms MarkObjects: 6.768000 ms  DeleteObjects: 0.109300 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:video-codec-MediaFoundation-h265: 746d11721c4dcdbdad8f713fa42b33f4 -> 
+  custom:CustomObjectIndexerAttribute: bc11b3a6c3213fcdd17b65e7da85e133 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 2591456.860855 seconds.
+  path: Assets/Animations/Enemies/Anim Bowser Fire.controller
+  artifactKey: Guid(3877e8a4e2fc94bd1be844aea38eaa1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Animations/Enemies/Anim Bowser Fire.controller using Guid(3877e8a4e2fc94bd1be844aea38eaa1f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e73cdd259855519d917733097250535d') in 0.155798 seconds 
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 701.455307 seconds.
+  path: Assets/Materials/Slippery.physicsMaterial2D
+  artifactKey: Guid(a0d545b2f5fea4291be5d6055197a0dd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Materials/Slippery.physicsMaterial2D using Guid(a0d545b2f5fea4291be5d6055197a0dd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '047c8787fd284e83cdbe2c0411f4df31') in 0.139584 seconds 
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 47.909136 seconds.
+  path: Assets/Prefabs/Barriers/Patrolling Enemy Barrier.prefab
+  artifactKey: Guid(77da8a2a120b44132b2ada095c04d034) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Barriers/Patrolling Enemy Barrier.prefab using Guid(77da8a2a120b44132b2ada095c04d034) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b3afc63951e84dd0f6d0755ebf0e9db1') in 0.254667 seconds 
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time since last request: 11.515580 seconds.
+  path: Assets/Prefabs/Blocks/Brown Brick Block- Regular.prefab
+  artifactKey: Guid(884934ea3b1604605a91783a55f1e9e1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Blocks/Brown Brick Block- Regular.prefab using Guid(884934ea3b1604605a91783a55f1e9e1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b8ca158fc3224a3fdd69c31e7453361a') in 0.324469 seconds 
+Number of asset objects unloaded after import = 59
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Prefabs/Blocks/Brown Brick Block- Starman.prefab
+  artifactKey: Guid(c1aa56558782a415baa0f386b773e844) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Blocks/Brown Brick Block- Starman.prefab using Guid(c1aa56558782a415baa0f386b773e844) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f4d4b5bbfc12c06f8c356fb68663a663') in 0.083708 seconds 
+Number of asset objects unloaded after import = 68
+========================================================================
+Received Import Request.
+  Time since last request: 0.000067 seconds.
+  path: Assets/Prefabs/Blocks/Green Brick Block- Starman.prefab
+  artifactKey: Guid(30c73adcd51a64dacb5177d0fdd8849d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Blocks/Green Brick Block- Starman.prefab using Guid(30c73adcd51a64dacb5177d0fdd8849d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '77e0f21f7e2ae0f7f5380e9f25591ac4') in 0.033164 seconds 
+Number of asset objects unloaded after import = 69
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Prefabs/Blocks/Green Brick Block- MultiCoin.prefab
+  artifactKey: Guid(fa68cc0283ca448a5afbdc9ab69ce657) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Blocks/Green Brick Block- MultiCoin.prefab using Guid(fa68cc0283ca448a5afbdc9ab69ce657) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '25f971fc04dff6cfa0054858ef8aa102') in 0.032477 seconds 
+Number of asset objects unloaded after import = 69
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Prefabs/Blocks/Green Brick Block- Regular.prefab
+  artifactKey: Guid(f095f80a7e318491f9980c56adfd0d23) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Blocks/Green Brick Block- Regular.prefab using Guid(f095f80a7e318491f9980c56adfd0d23) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fcb37bd7936cd134a614b0d62220bf9f') in 0.029140 seconds 
+Number of asset objects unloaded after import = 60
+========================================================================
+Received Import Request.
+  Time since last request: 0.000046 seconds.
+  path: Assets/Prefabs/Blocks/Green Question Block- Oneup Light.prefab
+  artifactKey: Guid(6a19d494341d74332907c69c1c018306) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Blocks/Green Question Block- Oneup Light.prefab using Guid(6a19d494341d74332907c69c1c018306) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7230d1ae6e16182cb74ff5379c31ab1e') in 0.042568 seconds 
+Number of asset objects unloaded after import = 63
+========================================================================
+Received Import Request.
+  Time since last request: 0.000045 seconds.
+  path: Assets/Prefabs/Blocks/Wall Green Brick Block- Oneup Dark.prefab
+  artifactKey: Guid(e2725c654d32e40178eaded68bceda92) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Blocks/Wall Green Brick Block- Oneup Dark.prefab using Guid(e2725c654d32e40178eaded68bceda92) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7ab148a8da1640ca5cd95b4905638f78') in 0.038823 seconds 
+Number of asset objects unloaded after import = 61
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Prefabs/Blocks/Green Brick Piece.prefab
+  artifactKey: Guid(3a8a79c59bf1e49d9a239e569e5095bb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Blocks/Green Brick Piece.prefab using Guid(3a8a79c59bf1e49d9a239e569e5095bb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '36384713d862202bc3d617d9d34046d6') in 0.025069 seconds 
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Prefabs/Blocks/Wall Green Brick Block- Starman.prefab
+  artifactKey: Guid(acafa368756984abfa8b29d7f1d61d9a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Blocks/Wall Green Brick Block- Starman.prefab using Guid(acafa368756984abfa8b29d7f1d61d9a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c3d9b085414c5722eb33c4ab7cb0f0b9') in 0.036132 seconds 
+Number of asset objects unloaded after import = 69
+========================================================================
+Received Import Request.
+  Time since last request: 0.000110 seconds.
+  path: Assets/Prefabs/Blocks/Green Question Block- Coin.prefab
+  artifactKey: Guid(a4aab7739375b4ec68d7c90c203fd9f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Blocks/Green Question Block- Coin.prefab using Guid(a4aab7739375b4ec68d7c90c203fd9f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0b05f4f096dd2eaf64dca0a1ac8a0c05') in 0.032114 seconds 
+Number of asset objects unloaded after import = 71
+========================================================================
+Received Import Request.
+  Time since last request: 5.727089 seconds.
+  path: Assets/Prefabs/Collectibles/Block Coin.prefab
+  artifactKey: Guid(23f7b1ed2b7144bc890483336c6d3f95) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Collectibles/Block Coin.prefab using Guid(23f7b1ed2b7144bc890483336c6d3f95) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ce99f8356dc452a1d6d67909f9d5f113') in 0.026166 seconds 
+Number of asset objects unloaded after import = 19
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Prefabs/Collectibles/Starman.prefab
+  artifactKey: Guid(89861955784d74571b3ef6a939769e08) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Collectibles/Starman.prefab using Guid(89861955784d74571b3ef6a939769e08) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '064b967ccdcfdbdb155cce3e3bf5fb54') in 0.024899 seconds 
+Number of asset objects unloaded after import = 19
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Prefabs/Collectibles/Fireflower.prefab
+  artifactKey: Guid(2d48a82d058c647b694e0fd9ac361dbd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Collectibles/Fireflower.prefab using Guid(2d48a82d058c647b694e0fd9ac361dbd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c1b95ef3a24a28cc9b5a75e1d44fc64f') in 0.030274 seconds 
+Number of asset objects unloaded after import = 18
+========================================================================
+Received Import Request.
+  Time since last request: 0.000048 seconds.
+  path: Assets/Prefabs/Collectibles/Oneup Mushroom Light.prefab
+  artifactKey: Guid(df23e13ad91594defbbbfbf97d2fb7b8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Collectibles/Oneup Mushroom Light.prefab using Guid(df23e13ad91594defbbbfbf97d2fb7b8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '1367e05bbea8f76fb4beec63109e30d7') in 0.025035 seconds 
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Prefabs/Collectibles/Brown Coin.prefab
+  artifactKey: Guid(0933b49153e7b46bf8acdcb029409ce5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Collectibles/Brown Coin.prefab using Guid(0933b49153e7b46bf8acdcb029409ce5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7f4a4de19828935fda57fd1e410821ea') in 0.053386 seconds 
+Number of asset objects unloaded after import = 17
+========================================================================
+Received Import Request.
+  Time since last request: 16.354244 seconds.
+  path: Assets/Prefabs/Enemies/Bowser Impostor - Goomba.prefab
+  artifactKey: Guid(34ffba594a73c44f7a012b870c1a1088) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Enemies/Bowser Impostor - Goomba.prefab using Guid(34ffba594a73c44f7a012b870c1a1088) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '946543424c3cdf1a99b5a3f6fda1cd69') in 0.113949 seconds 
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Prefabs/Enemies/Green Goomba.prefab
+  artifactKey: Guid(2296bbe1b552947e49916e817dd0ae3c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Enemies/Green Goomba.prefab using Guid(2296bbe1b552947e49916e817dd0ae3c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f816595836df15a1e970275c777a8cbe') in 0.086558 seconds 
+Number of asset objects unloaded after import = 25
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Prefabs/Enemies/Teal Koopa.prefab
+  artifactKey: Guid(0a9700c7ef9704ab0b83dd9769f7b459) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Enemies/Teal Koopa.prefab using Guid(0a9700c7ef9704ab0b83dd9769f7b459) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5138bcc1f9db9e51af6247b4f082d294') in 0.169949 seconds 
+Number of asset objects unloaded after import = 42
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Prefabs/Enemies/Red Koopa.prefab
+  artifactKey: Guid(747c4c71586ab400992674f1b3c976a1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Enemies/Red Koopa.prefab using Guid(747c4c71586ab400992674f1b3c976a1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5c75045cae529c5d849c3fd62f3def31') in 0.105693 seconds 
+Number of asset objects unloaded after import = 42
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Prefabs/Enemies/Bowser.prefab
+  artifactKey: Guid(a675a4f50a6844b1489dc0a253aae2a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Enemies/Bowser.prefab using Guid(a675a4f50a6844b1489dc0a253aae2a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '20fa9fecba6d6fa35924e5e0a5129077') in 0.113501 seconds 
+Number of asset objects unloaded after import = 35
+========================================================================
+Received Import Request.
+  Time since last request: 0.000053 seconds.
+  path: Assets/Prefabs/Enemies/Firebar.prefab
+  artifactKey: Guid(6ab7adeca8ea944a18c2ad340290133f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Enemies/Firebar.prefab using Guid(6ab7adeca8ea944a18c2ad340290133f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2145dbf8f625f89bf60e55665b99bbd5') in 0.034844 seconds 
+Number of asset objects unloaded after import = 53
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/Prefabs/Enemies/Green Koopa.prefab
+  artifactKey: Guid(02739983e8875481da95619ddc1b41e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Enemies/Green Koopa.prefab using Guid(02739983e8875481da95619ddc1b41e0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '65e4bf8a58c16a6ab9f534afe2fa7ee6') in 0.099897 seconds 
+Number of asset objects unloaded after import = 42
+========================================================================
+Received Import Request.
+  Time since last request: 34.690070 seconds.
+  path: Assets/Prefabs/Finish/Goal Post.prefab
+  artifactKey: Guid(35a97e9689b2a4f85b3d08e3d53732a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Finish/Goal Post.prefab using Guid(35a97e9689b2a4f85b3d08e3d53732a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0327637d11e23c7ef0bb495d043d3d0a') in 0.046678 seconds 
+Number of asset objects unloaded after import = 27
+========================================================================
+Received Import Request.
+  Time since last request: 0.000039 seconds.
+  path: Assets/Prefabs/Finish/Small Castle.prefab
+  artifactKey: Guid(bd49c6e92a89e4f22bb8e33a71b3baa5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Finish/Small Castle.prefab using Guid(bd49c6e92a89e4f22bb8e33a71b3baa5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e40f506e46154f911abd915f32dddbe6') in 0.041339 seconds 
+Number of asset objects unloaded after import = 21
+========================================================================
+Received Import Request.
+  Time since last request: 760.417060 seconds.
+  path: Assets/Prefabs/Ground/Brown Ground 5x2.prefab
+  artifactKey: Guid(f81d940271e184463825dd68ea0a061c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Ground/Brown Ground 5x2.prefab using Guid(f81d940271e184463825dd68ea0a061c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '4ea33f3d6da11885905cd7ab1aa24302') in 0.214367 seconds 
+Number of asset objects unloaded after import = 37
+========================================================================
+Received Import Request.
+  Time since last request: 0.000093 seconds.
+  path: Assets/Prefabs/Ground/Grey Brick Ground 1x2.prefab
+  artifactKey: Guid(4f9510c212b27405bb76aae26981adaa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Ground/Grey Brick Ground 1x2.prefab using Guid(4f9510c212b27405bb76aae26981adaa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ce92c8aa4abec9b7779f2d162da46d9e') in 0.050925 seconds 
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Import Request.
+  Time since last request: 0.000050 seconds.
+  path: Assets/Prefabs/Ground/Grey Brick Ground 7x1.prefab
+  artifactKey: Guid(a85cb52c28c634f8aa9e52573bfab9a8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Ground/Grey Brick Ground 7x1.prefab using Guid(a85cb52c28c634f8aa9e52573bfab9a8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7aaa93dddf8a8ccc6395ebdeeacf7048') in 0.061428 seconds 
+Number of asset objects unloaded after import = 41
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Prefabs/Ground/Green Ground 5x2.prefab
+  artifactKey: Guid(c2f9b816851684afbb145ae840defcfe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Ground/Green Ground 5x2.prefab using Guid(c2f9b816851684afbb145ae840defcfe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b982c6bd4141b3346445b4b01edcba43') in 0.055345 seconds 
+Number of asset objects unloaded after import = 37
+========================================================================
+Received Import Request.
+  Time since last request: 0.000038 seconds.
+  path: Assets/Prefabs/Ground/Tree Top 3x1.prefab
+  artifactKey: Guid(a9f29f3f36dfc4872a2686686aa6f6cb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Ground/Tree Top 3x1.prefab using Guid(a9f29f3f36dfc4872a2686686aa6f6cb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'beb553ed248f1cd6e02434a6ea53fe84') in 0.051287 seconds 
+Number of asset objects unloaded after import = 18
+========================================================================
+Received Import Request.
+  Time since last request: 0.000052 seconds.
+  path: Assets/Prefabs/Ground/Grey Brick Ground 7x2.prefab
+  artifactKey: Guid(19334f91e95a143079ceccebf868b0a7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Ground/Grey Brick Ground 7x2.prefab using Guid(19334f91e95a143079ceccebf868b0a7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'fc8955d93c8c2ad04138dcdf245148dd') in 0.055107 seconds 
+Number of asset objects unloaded after import = 76
+========================================================================
+Received Import Request.
+  Time since last request: 0.000075 seconds.
+  path: Assets/Prefabs/Ground/Tree Top 8x1.prefab
+  artifactKey: Guid(80a74a352c4be44919263ad4d0af29f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Ground/Tree Top 8x1.prefab using Guid(80a74a352c4be44919263ad4d0af29f5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7d0050cf8e20536745fcaa3d09c179cb') in 0.049701 seconds 
+Number of asset objects unloaded after import = 42
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Prefabs/Ground/Grey Brick Ground 1x1.prefab
+  artifactKey: Guid(1df5c32af0e8f44fb8a3f4808237a903) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Ground/Grey Brick Ground 1x1.prefab using Guid(1df5c32af0e8f44fb8a3f4808237a903) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '8de802c0c13a17ef1d1be16c764c4cac') in 0.027903 seconds 
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Prefabs/Ground/Tree Top 6x1.prefab
+  artifactKey: Guid(63d49b047656741be96dc45afee6ede5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Ground/Tree Top 6x1.prefab using Guid(63d49b047656741be96dc45afee6ede5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '7a721b6bc326745dc33ebf38aded2dae') in 0.030128 seconds 
+Number of asset objects unloaded after import = 36
+========================================================================
+Received Import Request.
+  Time since last request: 1.163856 seconds.
+  path: Assets/Prefabs/Pipes/Green Pipe 2x3.prefab
+  artifactKey: Guid(821c25020ee504bbf809183620187f71) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Pipes/Green Pipe 2x3.prefab using Guid(821c25020ee504bbf809183620187f71) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'be38858c0cce3101452385283536a665') in 0.041515 seconds 
+Number of asset objects unloaded after import = 17
+========================================================================
+Received Import Request.
+  Time since last request: 0.000047 seconds.
+  path: Assets/Prefabs/Pipes/Green Pipe 2x4.prefab
+  artifactKey: Guid(c50db9611ec0942cd913f415d36c68a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Pipes/Green Pipe 2x4.prefab using Guid(c50db9611ec0942cd913f415d36c68a6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a615bd810552c74174c36e8d2624f49d') in 0.035117 seconds 
+Number of asset objects unloaded after import = 20
+========================================================================
+Received Import Request.
+  Time since last request: 0.000069 seconds.
+  path: Assets/Prefabs/Pipes/Warp Green Pipe Side Long.prefab
+  artifactKey: Guid(bce07b3d21f4e4410b04d83d1d6eade4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Pipes/Warp Green Pipe Side Long.prefab using Guid(bce07b3d21f4e4410b04d83d1d6eade4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '91aba5a9df1473367907951ff5c0f117') in 0.048572 seconds 
+Number of asset objects unloaded after import = 56
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Prefabs/Pipes/Warp Green Pipe 2x3 Down.prefab
+  artifactKey: Guid(1a293281701144832b15e0aa52619bfa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Pipes/Warp Green Pipe 2x3 Down.prefab using Guid(1a293281701144832b15e0aa52619bfa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '43125309c2dee0d0ce3f12f275289560') in 0.109842 seconds 
+Number of asset objects unloaded after import = 28
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Prefabs/Pipes/Warp Green Pipe 2x2 Down.prefab
+  artifactKey: Guid(6af6ab87ed8ba47c4932999f3f4eff85) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Pipes/Warp Green Pipe 2x2 Down.prefab using Guid(6af6ab87ed8ba47c4932999f3f4eff85) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'ab64a92aa6beca8995dcd61b821407db') in 0.491691 seconds 
+Number of asset objects unloaded after import = 20
+========================================================================
+Received Import Request.
+  Time since last request: 45.596656 seconds.
+  path: Assets/Prefabs/Platforms/Bridge End.prefab
+  artifactKey: Guid(70209151eb31640c695252f01d86ddac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Platforms/Bridge End.prefab using Guid(70209151eb31640c695252f01d86ddac) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '101b8c6a48aae72dc226eaa28ee64fec') in 0.041656 seconds 
+Number of asset objects unloaded after import = 24
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Prefabs/Platforms/Brown Marble 1x3.prefab
+  artifactKey: Guid(f277eda5fa321457ea3ca5b5bc379984) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Platforms/Brown Marble 1x3.prefab using Guid(f277eda5fa321457ea3ca5b5bc379984) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'cdec25a9bd8db663fd95c779eb2e3d65') in 0.031882 seconds 
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Prefabs/Platforms/Brown Marble Finish 2.prefab
+  artifactKey: Guid(ddd161080181b4116adccc633a813ac9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Platforms/Brown Marble Finish 2.prefab using Guid(ddd161080181b4116adccc633a813ac9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9718b8aa18059217061588bcc4930818') in 0.041005 seconds 
+Number of asset objects unloaded after import = 144
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Prefabs/Platforms/Moving Platform Horizontal Struct.prefab
+  artifactKey: Guid(00e9a2e57f0b44b198646211bf581a10) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Platforms/Moving Platform Horizontal Struct.prefab using Guid(00e9a2e57f0b44b198646211bf581a10) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '2ce51a4159350490315f0530c085e7e4') in 0.050363 seconds 
+Number of asset objects unloaded after import = 20
+========================================================================
+Received Import Request.
+  Time since last request: 0.000077 seconds.
+  path: Assets/Prefabs/Platforms/Moving Platform Vertical Spawner.prefab
+  artifactKey: Guid(1c732d65948dd4347bfcf68a85805705) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Platforms/Moving Platform Vertical Spawner.prefab using Guid(1c732d65948dd4347bfcf68a85805705) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '65bb290548270ffae7fd4932439c7682') in 0.030919 seconds 
+Number of asset objects unloaded after import = 25
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Prefabs/Platforms/Brown Marble Finish 1.prefab
+  artifactKey: Guid(c84c914d3db3448ecb51dedbb98f989b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Platforms/Brown Marble Finish 1.prefab using Guid(c84c914d3db3448ecb51dedbb98f989b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '75a4ff5b6bcc87bff54c8c458182dae9') in 0.039720 seconds 
+Number of asset objects unloaded after import = 176
+========================================================================
+Received Import Request.
+  Time since last request: 0.000032 seconds.
+  path: Assets/Prefabs/Platforms/Green Marble 1x3.prefab
+  artifactKey: Guid(90945616a8def4ec98e8df9dda2a6f9f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Platforms/Green Marble 1x3.prefab using Guid(90945616a8def4ec98e8df9dda2a6f9f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '9057acbfae50dfc2b2ea3e4b0dd107ce') in 0.027502 seconds 
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Prefabs/Platforms/Bridge Piece 1x1.prefab
+  artifactKey: Guid(a9ebed28029b74048835b5bfafd87622) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Platforms/Bridge Piece 1x1.prefab using Guid(a9ebed28029b74048835b5bfafd87622) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd4d74bfae0eccf449657599605d3eea6') in 0.028090 seconds 
+Number of asset objects unloaded after import = 20
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Prefabs/Platforms/Green Marble 1x1.prefab
+  artifactKey: Guid(faf1694d50d8c4db58ace2859ba91cd7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Platforms/Green Marble 1x1.prefab using Guid(faf1694d50d8c4db58ace2859ba91cd7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e13b6f4c5b839eb53461eaf150b5077f') in 0.029354 seconds 
+Number of asset objects unloaded after import = 8
+========================================================================
+Received Import Request.
+  Time since last request: 0.000019 seconds.
+  path: Assets/Prefabs/Platforms/Moving Platform Vertical.prefab
+  artifactKey: Guid(fc3bb4b8ab4a84037846035bed0fdde1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Platforms/Moving Platform Vertical.prefab using Guid(fc3bb4b8ab4a84037846035bed0fdde1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'eddef95bf04d82b2554ca67e0cb2f0dc') in 0.035400 seconds 
+Number of asset objects unloaded after import = 15
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/Prefabs/Platforms/Moving Platform Vertical Struct.prefab
+  artifactKey: Guid(31960f7f159f547ba9bf578cbb67d38d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Platforms/Moving Platform Vertical Struct.prefab using Guid(31960f7f159f547ba9bf578cbb67d38d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'a20d56e6db8bf6dc9c077fc06255f859') in 0.031016 seconds 
+Number of asset objects unloaded after import = 20
+========================================================================
+Received Import Request.
+  Time since last request: 21.115682 seconds.
+  path: Assets/Prefabs/Scenery/Bush 2x1.prefab
+  artifactKey: Guid(c4b425e6b88844ab2a10bfad1790d4b7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Scenery/Bush 2x1.prefab using Guid(c4b425e6b88844ab2a10bfad1790d4b7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '0776e8c905258e35cba8018c4324d4db') in 0.040018 seconds 
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Prefabs/Scenery/Cloud Blue 2x1.prefab
+  artifactKey: Guid(28dd786f4a8f64a2d94517bc48e1754a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Scenery/Cloud Blue 2x1.prefab using Guid(28dd786f4a8f64a2d94517bc48e1754a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'e53b20feb18b90c514be336c82001016') in 0.024665 seconds 
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Prefabs/Scenery/Lava 3x1.prefab
+  artifactKey: Guid(26fc6c238753c4fe29b9336a1c4bf545) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Scenery/Lava 3x1.prefab using Guid(26fc6c238753c4fe29b9336a1c4bf545) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '76fa64510ed928cdd62fc980495fc0a6') in 0.023458 seconds 
+Number of asset objects unloaded after import = 16
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/Prefabs/Scenery/Lava 3x2.prefab
+  artifactKey: Guid(66a8a532e2ffb45218c536c84a32e57a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Scenery/Lava 3x2.prefab using Guid(66a8a532e2ffb45218c536c84a32e57a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f3163f05fe5ed4a0314c94922a7ab245') in 0.024597 seconds 
+Number of asset objects unloaded after import = 34
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/Prefabs/Scenery/Mountain Big.prefab
+  artifactKey: Guid(e68e60337463c450fb7fdc1974ca2f74) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Scenery/Mountain Big.prefab using Guid(e68e60337463c450fb7fdc1974ca2f74) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '08212787af2e94c263defa39eedb3b34') in 0.027725 seconds 
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time since last request: 6.099830 seconds.
+  path: Assets/Sounds/14-hurry-underground-.mp3
+  artifactKey: Guid(c1e811623125c4ec89bf2ee727031911) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Sounds/14-hurry-underground-.mp3 using Guid(c1e811623125c4ec89bf2ee727031911) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '3b60d25580e1625a8eedfa2c128b80a8') in 0.403878 seconds 
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/Sounds/smb_1-up.wav
+  artifactKey: Guid(cdc43de50f4574c75afcc7e74975b29a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Sounds/smb_1-up.wav using Guid(cdc43de50f4574c75afcc7e74975b29a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bdaa931f3ba2881b58eea4b5595f771d') in 0.025861 seconds 
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/Sounds/smb_warning.wav
+  artifactKey: Guid(c0ea6c25686884e1a9547efdebf43492) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Sounds/smb_warning.wav using Guid(c0ea6c25686884e1a9547efdebf43492) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'c75406a8507c493b47aee2242eaafc14') in 0.020615 seconds 
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Sounds/17-hurry-starman-.mp3
+  artifactKey: Guid(f1d4bda1392ad4f6cb3bb8e494af8eb5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Sounds/17-hurry-starman-.mp3 using Guid(f1d4bda1392ad4f6cb3bb8e494af8eb5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '22bcbd1677d74272471fdd0571ec8fd0') in 0.019139 seconds 
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/Sounds/smb_jump-super.wav
+  artifactKey: Guid(7988561719a0c40049ae5a3c2870d1e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Sounds/smb_jump-super.wav using Guid(7988561719a0c40049ae5a3c2870d1e7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'aee2e9d99e489b30eea53b8595a767c7') in 0.020798 seconds 
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Sounds/smb_powerup.wav
+  artifactKey: Guid(26301d2e86e99420599e315297a825df) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Sounds/smb_powerup.wav using Guid(26301d2e86e99420599e315297a825df) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '027d32ecb4924b7db8ced652347f94e7') in 0.029584 seconds 
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/Sounds/smb_pause.wav
+  artifactKey: Guid(5aec150c938c24103aaf3606c480427c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Sounds/smb_pause.wav using Guid(5aec150c938c24103aaf3606c480427c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '28caf16bc238eb04135ee128d41f3fcd') in 0.023476 seconds 
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/Sounds/smb_bowserfire.wav
+  artifactKey: Guid(de02ec0c771a0476cb3609ebf94653a8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Sounds/smb_bowserfire.wav using Guid(de02ec0c771a0476cb3609ebf94653a8) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f5e2f371ae5434653e67396170d69229') in 0.020718 seconds 
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Sounds/smb_fireball.wav
+  artifactKey: Guid(7016dd03d29e64aa18bc6f1ae5bd8bec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Sounds/smb_fireball.wav using Guid(7016dd03d29e64aa18bc6f1ae5bd8bec) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'd056cd05776382c86806e910972cd49d') in 0.025206 seconds 
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Sounds/18-hurry-overworld-.mp3
+  artifactKey: Guid(980db8ff7fdfd4de9b676bef749ea0a7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Sounds/18-hurry-overworld-.mp3 using Guid(980db8ff7fdfd4de9b676bef749ea0a7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'dddb7a53568295cabcce47fbbceda735') in 0.026619 seconds 
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000040 seconds.
+  path: Assets/Sounds/smb_bowserfalls.wav
+  artifactKey: Guid(04c05e6a635a94c57ba4f3a3f3aaa89f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Sounds/smb_bowserfalls.wav using Guid(04c05e6a635a94c57ba4f3a3f3aaa89f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '06c66c5252371d978f4d5dedaaa4bef1') in 0.034055 seconds 
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Sounds/09-game-over.mp3
+  artifactKey: Guid(6fd1f18ce7cdf476a84bc81adc494f51) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Sounds/09-game-over.mp3 using Guid(6fd1f18ce7cdf476a84bc81adc494f51) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '33a4fbe3d61397e1ede0565888e55a36') in 0.033766 seconds 
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000041 seconds.
+  path: Assets/Sounds/03-underwater.mp3
+  artifactKey: Guid(062bfccde474844c4a0e5100933f09e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Sounds/03-underwater.mp3 using Guid(062bfccde474844c4a0e5100933f09e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f82c222288d222d316e6d5d77bb65df7') in 0.034921 seconds 
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/Sounds/10-game-over-2.mp3
+  artifactKey: Guid(f93bcca6e8e444c80bcba277102b7fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Sounds/10-game-over-2.mp3 using Guid(f93bcca6e8e444c80bcba277102b7fc7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '5e54454d4697a9679b301a8cbbb5af2d') in 0.034883 seconds 
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Sounds/08-you-re-dead.mp3
+  artifactKey: Guid(90ceef20da9a84d9891da3179ede4177) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Sounds/08-you-re-dead.mp3 using Guid(90ceef20da9a84d9891da3179ede4177) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '81c32f934f8d21c6aee82ced9452702f') in 0.022632 seconds 
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/Sounds/02-underworld.mp3
+  artifactKey: Guid(d8538255f671b4550bce48803d6a0053) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Sounds/02-underworld.mp3 using Guid(d8538255f671b4550bce48803d6a0053) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f4534070d99167e9052721f7b1d6d6a1') in 0.035856 seconds 
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000022 seconds.
+  path: Assets/Sounds/smb_powerup_appears.wav
+  artifactKey: Guid(97a450c65284a4a3094ba5c2221a492b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Sounds/smb_powerup_appears.wav using Guid(97a450c65284a4a3094ba5c2221a492b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '648301ddc3bb0afbafd451f1e14f8541') in 0.024262 seconds 
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 1.957636 seconds.
+  path: Assets/Sprites/enemies.png
+  artifactKey: Guid(7eb68ac47e5fe4bbca37c767951ce034) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Sprites/enemies.png using Guid(7eb68ac47e5fe4bbca37c767951ce034) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'bc9d04c6aa43e8ca251cfb8dd5e6d27b') in 0.308725 seconds 
+Number of asset objects unloaded after import = 127
+========================================================================
+Received Import Request.
+  Time since last request: 0.000044 seconds.
+  path: Assets/Sprites/title.png
+  artifactKey: Guid(b7ad18d1d8f1b47e2bd2aba81b318ef9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Sprites/title.png using Guid(b7ad18d1d8f1b47e2bd2aba81b318ef9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '297048276abab8ee269124979bc202e0') in 0.027085 seconds 
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/Sprites/gear.png
+  artifactKey: Guid(f737c6e79af9d43ee8ec3f489c1bb45c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Sprites/gear.png using Guid(f737c6e79af9d43ee8ec3f489c1bb45c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'f1269db3186515434b911b31a06512ab') in 0.027587 seconds 
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/Sprites/mario.png
+  artifactKey: Guid(f1bde3f95d8d049e59a4208ea4358c51) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Sprites/mario.png using Guid(f1bde3f95d8d049e59a4208ea4358c51) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: 'b151bd293c480d10832ca09b44b4d518') in 0.214326 seconds 
+Number of asset objects unloaded after import = 90
+========================================================================
+Received Import Request.
+  Time since last request: 8462.230058 seconds.
+  path: Assets/Prefabs/Blocks/Green Question Block- Oneup Light.prefab
+  artifactKey: Guid(6a19d494341d74332907c69c1c018306) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Number of updated assets reloaded before import = 0
+Start importing Assets/Prefabs/Blocks/Green Question Block- Oneup Light.prefab using Guid(6a19d494341d74332907c69c1c018306) Importer(815301076,1909f56bfc062723c751e8b465ee728b)  -> (artifact id: '27776dfe7ccc0f1e3584e90e25c5ff92') in 0.488485 seconds 
+Number of asset objects unloaded after import = 64

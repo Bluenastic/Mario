@@ -1,0 +1,549 @@
+{ "pid": 0, "tid": -1, "ph": "M", "name": "process_name", "args": { "name": "BeeDriver" } },
+{ "pid": 0, "tid": -1, "ph": "M", "name": "process_sort_index", "args": { "sort_index": "-2" } },
+{ "pid": 0, "tid": 1, "ph": "M", "name": "thread_name", "args": { "name": "" } },
+{ "pid": 0, "tid": 1, "ts": 1746800337906430, "dur": 4553267, "ph": "X", "name": "Build Player", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1746800337906918, "dur": 8048, "ph": "X", "name": "WriteBuildProgramData", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1746800337914975, "dur": 112029, "ph": "X", "name": "Run Backend", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1746800338027006, "dur": 1585899, "ph": "X", "name": "BuildProgram", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1746800339612908, "dur": 2836402, "ph": "X", "name": "Run Backend", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1746800342449315, "dur": 10378, "ph": "X", "name": "Finish", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1746800342461224, "dur": 62, "ph": "X", "name": "", "args": {} },
+{ "pid": 35942, "tid": -1, "ph": "M", "name": "process_name", "args": { "name": "netcorerun.dll" } },
+{ "pid": 35942, "tid": -1, "ph": "M", "name": "process_sort_index", "args": { "sort_index": "-1" } },
+{ "pid": 35942, "tid": 1, "ph": "M", "name": "thread_name", "args": { "name": "" } },
+{ "pid": 35942, "tid": 1, "ts": 1746800339354265, "dur": 222186, "ph": "X", "name": "BuildProgram", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1746800339355441, "dur": 78817, "ph": "X", "name": "BuildProgramContextConstructor", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1746800339548677, "dur": 4773, "ph": "X", "name": "OutputData.Write", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1746800339553455, "dur": 22981, "ph": "X", "name": "Backend.Write", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1746800339554411, "dur": 20978, "ph": "X", "name": "JsonToString", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1746800339586379, "dur": 1656, "ph": "X", "name": "", "args": {} },
+{ "pid": 35942, "tid": 1, "ts": 1746800339580518, "dur": 7553, "ph": "X", "name": "Write chrome-trace events", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1746800342461447, "dur": 564, "ph": "X", "name": "buildprogram0.traceevents", "args": {} },
+{ "cat":"", "pid":12345, "tid":0, "ts":0, "ph":"M", "name":"process_name", "args": { "name":"bee_backend" } }
+,{ "pid":12345, "tid":0, "ts":1746800339663000, "dur":2056, "ph":"X", "name": "DriverInitData",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1746800339665066, "dur":49, "ph":"X", "name": "Tundra",  "args": { "detail":"RemoveStaleOutputs" }}
+,{ "pid":12345, "tid":0, "ts":1746800339665126, "dur":16, "ph":"X", "name": "Tundra",  "args": { "detail":"PrepareNodes" }}
+,{ "pid":12345, "tid":0, "ts":1746800339665143, "dur":359, "ph":"X", "name": "Tundra",  "args": { "detail":"BuildQueueInit" }}
+,{ "pid":12345, "tid":0, "ts":1746800339665536, "dur":510, "ph":"X", "name": "EnqueueRequestedNodes",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1746800339666046, "dur":1, "ph":"X", "name": "SortWorkingStack",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1746800342422650, "dur":225, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1746800342422875, "dur":27, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1746800342422902, "dur":3, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1746800342422905, "dur":39, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1746800342422945, "dur":2, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1746800342422947, "dur":28, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1746800342422975, "dur":3, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1746800342422978, "dur":21, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1746800342422999, "dur":2, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1746800342423001, "dur":15, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1746800342423016, "dur":3, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1746800342423019, "dur":23, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1746800342423042, "dur":4, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1746800342423047, "dur":21, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1746800342423068, "dur":1, "ph":"X", "name": "JoinBuildThread",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1746800342423069, "dur":20, "ph":"X", "name": "ThreadStateDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1746800342423089, "dur":1, "ph":"X", "name": "SharedResourceDestroy",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1746800342423116, "dur":5, "ph":"X", "name": "BuildQueueDestroyTail",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1746800342423599, "dur":2478, "ph":"X", "name": "Tundra",  "args": { "detail":"Write AllBuiltNodes" }}
+,{ "pid":12345, "tid":1, "ts":1746800339666167, "dur":0, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1746800339666167, "dur":3236, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1746800339669411, "dur":27110, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":1, "ts":1746800339696526, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1746800339696536, "dur":3744, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":1, "ts":1746800339700364, "dur":181448, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":1, "ts":1746800339881820, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1746800339881829, "dur":2645, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":1, "ts":1746800339884553, "dur":44558, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1746800339929119, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1746800339929131, "dur":1342, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1746800339930500, "dur":151280, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UnityAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1746800340081789, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1746800340081804, "dur":1557, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UnityAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1746800340083375, "dur":100287, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1746800340183668, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1746800340183679, "dur":1382, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1746800340185074, "dur":103120, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.StreamingModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1746800340288201, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1746800340288212, "dur":8690, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.StreamingModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1746800340296917, "dur":96770, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1746800340393695, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1746800340393706, "dur":6135, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1746800340399855, "dur":46529, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1746800340446390, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1746800340446431, "dur":1114, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1746800340447558, "dur":51129, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1746800340498694, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1746800340498704, "dur":1520, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1746800340500245, "dur":52465, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.ClusterInputModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1746800340552715, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1746800340552724, "dur":4648, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.ClusterInputModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1746800340557387, "dur":88653, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1746800340646045, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1746800340646053, "dur":3783, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1746800340649852, "dur":176427, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll" }}
+,{ "pid":12345, "tid":1, "ts":1746800340826286, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1746800340826297, "dur":15422, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/Unity.VisualScripting.Antlr3.Runtime.dll" }}
+,{ "pid":12345, "tid":1, "ts":1746800340841733, "dur":249577, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":1, "ts":1746800341091318, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1746800341091330, "dur":17560, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":1, "ts":1746800341108908, "dur":242857, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":1, "ts":1746800341351772, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1746800341351784, "dur":5840, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":1, "ts":1746800341357639, "dur":97678, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/netstandard.dll" }}
+,{ "pid":12345, "tid":1, "ts":1746800341455326, "dur":4, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1746800341455342, "dur":1561, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/netstandard.dll" }}
+,{ "pid":12345, "tid":1, "ts":1746800341456918, "dur":796652, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/Mono.Security.dll" }}
+,{ "pid":12345, "tid":1, "ts":1746800342253581, "dur":5, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1746800342253598, "dur":1858, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/Mono.Security.dll" }}
+,{ "pid":12345, "tid":1, "ts":1746800342255477, "dur":167112, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1746800339666201, "dur":1, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1746800339666202, "dur":3223, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1746800339669426, "dur":22913, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":2, "ts":1746800339692343, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1746800339692362, "dur":1648, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":2, "ts":1746800339694060, "dur":95, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":2, "ts":1746800339694158, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1746800339694164, "dur":3083, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":2, "ts":1746800339697315, "dur":168573, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":2, "ts":1746800339865896, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1746800339865960, "dur":30085, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":2, "ts":1746800339896129, "dur":50993, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UnityTestProtocolModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1746800339947129, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1746800339947139, "dur":4587, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UnityTestProtocolModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1746800339951743, "dur":152081, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UNETModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1746800340103830, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1746800340103840, "dur":42601, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UNETModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1746800340146464, "dur":94349, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.TerrainModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1746800340240817, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1746800340240824, "dur":2328, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.TerrainModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1746800340243165, "dur":66021, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1746800340309199, "dur":4, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1746800340309220, "dur":1951, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1746800340311187, "dur":54049, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.PerformanceReportingModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1746800340365243, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1746800340365254, "dur":1122, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.PerformanceReportingModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1746800340366390, "dur":68942, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1746800340435339, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1746800340435349, "dur":4686, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1746800340440053, "dur":119709, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.GameCenterModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1746800340559769, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1746800340559780, "dur":3937, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.GameCenterModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1746800340563736, "dur":70169, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1746800340633909, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1746800340633919, "dur":1278, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1746800340635212, "dur":183453, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":2, "ts":1746800340818676, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1746800340818687, "dur":4785, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/Unity.VisualScripting.Core.dll" }}
+,{ "pid":12345, "tid":2, "ts":1746800340823492, "dur":525962, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":2, "ts":1746800341349463, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1746800341349475, "dur":7020, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":2, "ts":1746800341356511, "dur":256592, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":2, "ts":1746800341613108, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1746800341613117, "dur":9702, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":2, "ts":1746800341622835, "dur":14, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets5.assets" }}
+,{ "pid":12345, "tid":2, "ts":1746800341622851, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1746800341622857, "dur":1510, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets5.assets" }}
+,{ "pid":12345, "tid":2, "ts":1746800341624387, "dur":23, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets4.resource" }}
+,{ "pid":12345, "tid":2, "ts":1746800341624413, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1746800341624420, "dur":5200, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets4.resource" }}
+,{ "pid":12345, "tid":2, "ts":1746800341629638, "dur":14, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets3.assets" }}
+,{ "pid":12345, "tid":2, "ts":1746800341629657, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1746800341629665, "dur":1102, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets3.assets" }}
+,{ "pid":12345, "tid":2, "ts":1746800341630781, "dur":13, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets10.resource" }}
+,{ "pid":12345, "tid":2, "ts":1746800341630798, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1746800341630803, "dur":3023, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets10.resource" }}
+,{ "pid":12345, "tid":2, "ts":1746800341633840, "dur":13, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets0.assets" }}
+,{ "pid":12345, "tid":2, "ts":1746800341633856, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1746800341633862, "dur":1520, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets0.assets" }}
+,{ "pid":12345, "tid":2, "ts":1746800341635396, "dur":15, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/level9" }}
+,{ "pid":12345, "tid":2, "ts":1746800341635413, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1746800341635421, "dur":17523, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/level9" }}
+,{ "pid":12345, "tid":2, "ts":1746800341652962, "dur":11, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/level5" }}
+,{ "pid":12345, "tid":2, "ts":1746800341652976, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1746800341652982, "dur":2488, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/level5" }}
+,{ "pid":12345, "tid":2, "ts":1746800341655492, "dur":18, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/level4" }}
+,{ "pid":12345, "tid":2, "ts":1746800341655513, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1746800341655521, "dur":2360, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/level4" }}
+,{ "pid":12345, "tid":2, "ts":1746800341657895, "dur":12, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/level1" }}
+,{ "pid":12345, "tid":2, "ts":1746800341657910, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1746800341657915, "dur":1787, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/level1" }}
+,{ "pid":12345, "tid":2, "ts":1746800341659721, "dur":15, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/globalgamemanagers.assets" }}
+,{ "pid":12345, "tid":2, "ts":1746800341659739, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1746800341659747, "dur":1387, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/globalgamemanagers.assets" }}
+,{ "pid":12345, "tid":2, "ts":1746800341661146, "dur":127, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/boot.config" }}
+,{ "pid":12345, "tid":2, "ts":1746800341661276, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1746800341661282, "dur":1352, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/boot.config" }}
+,{ "pid":12345, "tid":2, "ts":1746800341662651, "dur":759936, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1746800339665983, "dur":74, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1746800339666060, "dur":3336, "ph":"X", "name": "CheckDagSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1746800339669411, "dur":1, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"WriteText Library/Bee/artifacts/WinPlayerBuildProgram/Data/app.info" }}
+,{ "pid":12345, "tid":3, "ts":1746800339669419, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1746800339671800, "dur":1363, "ph":"X", "name": "WriteText",  "args": { "detail":"Library/Bee/artifacts/WinPlayerBuildProgram/Data/app.info" }}
+,{ "pid":12345, "tid":3, "ts":1746800339673167, "dur":25, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/app.info" }}
+,{ "pid":12345, "tid":3, "ts":1746800339673194, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1746800339673439, "dur":1946, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/app.info" }}
+,{ "pid":12345, "tid":3, "ts":1746800339675388, "dur":16396, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":3, "ts":1746800339691790, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1746800339691800, "dur":1320, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":3, "ts":1746800339693189, "dur":15441, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":3, "ts":1746800339708637, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1746800339708648, "dur":3356, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":3, "ts":1746800339712103, "dur":127534, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.XRModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1746800339839640, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1746800339839647, "dur":1224, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.XRModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1746800339840887, "dur":63544, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1746800339904438, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1746800339904448, "dur":3622, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1746800339908087, "dur":45294, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1746800339953388, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1746800339953398, "dur":1356, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1746800339954770, "dur":49450, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UmbraModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1746800340004227, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1746800340004238, "dur":6403, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UmbraModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1746800340010657, "dur":63786, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1746800340074452, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1746800340074466, "dur":1746, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1746800340076226, "dur":193541, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1746800340269774, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1746800340269784, "dur":7774, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1746800340277580, "dur":53099, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1746800340330696, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1746800340330709, "dur":4882, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1746800340335615, "dur":81246, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.LocalizationModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1746800340416874, "dur":4, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1746800340416894, "dur":1693, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.LocalizationModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1746800340418603, "dur":44704, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1746800340463316, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1746800340463329, "dur":1338, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1746800340464680, "dur":249200, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1746800340713886, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1746800340713896, "dur":2952, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1746800340716864, "dur":229196, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":3, "ts":1746800340946109, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1746800340946122, "dur":10498, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":3, "ts":1746800340956641, "dur":197313, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.Numerics.dll" }}
+,{ "pid":12345, "tid":3, "ts":1746800341153962, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1746800341153976, "dur":2339, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.Numerics.dll" }}
+,{ "pid":12345, "tid":3, "ts":1746800341156333, "dur":141749, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":3, "ts":1746800341298090, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1746800341298110, "dur":43763, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":3, "ts":1746800341341895, "dur":399428, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.Configuration.dll" }}
+,{ "pid":12345, "tid":3, "ts":1746800341741330, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1746800341741341, "dur":1380, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.Configuration.dll" }}
+,{ "pid":12345, "tid":3, "ts":1746800341742736, "dur":679895, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1746800339666064, "dur":1, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1746800339666065, "dur":3344, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1746800339669412, "dur":424, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":4, "ts":1746800339669840, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1746800339682873, "dur":2792, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":4, "ts":1746800339685740, "dur":137, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":4, "ts":1746800339685880, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1746800339687903, "dur":5665, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":4, "ts":1746800339693637, "dur":97, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":4, "ts":1746800339693737, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1746800339693745, "dur":3420, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":4, "ts":1746800339697266, "dur":126545, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800339823817, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1746800339824213, "dur":1786, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800339826071, "dur":90327, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.VFXModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800339916405, "dur":6, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1746800339916420, "dur":1450, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.VFXModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800339917883, "dur":48140, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800339966030, "dur":7, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1746800339966044, "dur":1847, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800339967906, "dur":115902, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UIElementsNativeModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800340083812, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1746800340083820, "dur":1137, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UIElementsNativeModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800340084974, "dur":51446, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.TerrainPhysicsModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800340136427, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1746800340136438, "dur":28226, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.TerrainPhysicsModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800340164683, "dur":147822, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800340312511, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1746800340312521, "dur":1707, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800340314244, "dur":105683, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.ParticleSystemModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800340419935, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1746800340419948, "dur":1512, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.ParticleSystemModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800340421476, "dur":60341, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.GIModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800340481824, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1746800340481834, "dur":1372, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.GIModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800340483220, "dur":68501, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.ClusterRendererModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800340551727, "dur":4, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1746800340551739, "dur":2644, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.ClusterRendererModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800340554399, "dur":48719, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.ARModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800340603125, "dur":5, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1746800340603138, "dur":4519, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.ARModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800340607673, "dur":211796, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800340819473, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1746800340819595, "dur":21860, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/Unity.VisualScripting.State.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800340841473, "dur":240186, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.Transactions.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800341081669, "dur":4, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1746800341081684, "dur":2795, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.Transactions.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800341084494, "dur":99795, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800341184296, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1746800341184307, "dur":5133, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800341189473, "dur":414831, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800341604312, "dur":4, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1746800341604325, "dur":3601, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800341607946, "dur":397666, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800342005621, "dur":4, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1746800342005636, "dur":9855, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":4, "ts":1746800342015509, "dur":407083, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1746800339666183, "dur":1, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1746800339666184, "dur":3217, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1746800339669413, "dur":432, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":5, "ts":1746800339669855, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1746800339684697, "dur":3216, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":5, "ts":1746800339687991, "dur":194, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":5, "ts":1746800339688189, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1746800339688211, "dur":5415, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":5, "ts":1746800339693688, "dur":1763, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":5, "ts":1746800339695459, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1746800339695469, "dur":2874, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":5, "ts":1746800339698573, "dur":277891, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/UnityPlayer.dll" }}
+,{ "pid":12345, "tid":5, "ts":1746800339976470, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1746800339976480, "dur":21773, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/UnityPlayer.dll" }}
+,{ "pid":12345, "tid":5, "ts":1746800339998334, "dur":285383, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":5, "ts":1746800340283725, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1746800340283735, "dur":1960, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":5, "ts":1746800340285709, "dur":44016, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.ProfilerModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1746800340329732, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1746800340329745, "dur":1792, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.ProfilerModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1746800340331551, "dur":67018, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1746800340398575, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1746800340398585, "dur":2175, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1746800340400771, "dur":38931, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.HotReloadModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1746800340439717, "dur":4, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1746800340439739, "dur":7893, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.HotReloadModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1746800340447651, "dur":54216, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.dll" }}
+,{ "pid":12345, "tid":5, "ts":1746800340501873, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1746800340501883, "dur":1761, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.dll" }}
+,{ "pid":12345, "tid":5, "ts":1746800340503660, "dur":52527, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.ClothModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1746800340556212, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1746800340556223, "dur":5997, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.ClothModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1746800340562237, "dur":364231, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1746800340926477, "dur":6, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1746800340926494, "dur":3161, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1746800340929673, "dur":369292, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":5, "ts":1746800341298971, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1746800341298981, "dur":9260, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":5, "ts":1746800341308258, "dur":381611, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.Data.dll" }}
+,{ "pid":12345, "tid":5, "ts":1746800341689875, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1746800341689886, "dur":3772, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.Data.dll" }}
+,{ "pid":12345, "tid":5, "ts":1746800341693674, "dur":728964, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1746800339666151, "dur":0, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1746800339666151, "dur":3275, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1746800339669427, "dur":212, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":6, "ts":1746800339669642, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1746800339672564, "dur":4663, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":6, "ts":1746800339677323, "dur":142, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":6, "ts":1746800339677468, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1746800339677865, "dur":4673, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":6, "ts":1746800339682642, "dur":18939, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":6, "ts":1746800339701587, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1746800339701598, "dur":1791, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":6, "ts":1746800339703445, "dur":118990, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone.exe" }}
+,{ "pid":12345, "tid":6, "ts":1746800339822441, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1746800339822449, "dur":16911, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone.exe" }}
+,{ "pid":12345, "tid":6, "ts":1746800339839382, "dur":108744, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.VehiclesModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1746800339948164, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1746800339948174, "dur":6772, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.VehiclesModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1746800339954983, "dur":62152, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1746800340017178, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1746800340017190, "dur":1441, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1746800340018645, "dur":365324, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1746800340383976, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1746800340383988, "dur":5834, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1746800340389839, "dur":64659, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1746800340454505, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1746800340454516, "dur":5315, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1746800340459847, "dur":48143, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.CrashReportingModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1746800340507998, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1746800340508012, "dur":15282, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.CrashReportingModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1746800340523312, "dur":108210, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1746800340631529, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1746800340631539, "dur":1874, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1746800340633436, "dur":326968, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":6, "ts":1746800340960411, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1746800340960423, "dur":1872, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/Unity.VisualScripting.Flow.dll" }}
+,{ "pid":12345, "tid":6, "ts":1746800340962315, "dur":203301, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.Net.Http.dll" }}
+,{ "pid":12345, "tid":6, "ts":1746800341165624, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1746800341165635, "dur":1670, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.Net.Http.dll" }}
+,{ "pid":12345, "tid":6, "ts":1746800341167321, "dur":451680, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.Drawing.dll" }}
+,{ "pid":12345, "tid":6, "ts":1746800341619008, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1746800341619020, "dur":12488, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.Drawing.dll" }}
+,{ "pid":12345, "tid":6, "ts":1746800341631523, "dur":13, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets1.assets.resS" }}
+,{ "pid":12345, "tid":6, "ts":1746800341631539, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1746800341631545, "dur":2222, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets1.assets.resS" }}
+,{ "pid":12345, "tid":6, "ts":1746800341633785, "dur":16, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets0.assets.resS" }}
+,{ "pid":12345, "tid":6, "ts":1746800341633804, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1746800341633811, "dur":2421, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets0.assets.resS" }}
+,{ "pid":12345, "tid":6, "ts":1746800341636245, "dur":14, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/level8" }}
+,{ "pid":12345, "tid":6, "ts":1746800341636262, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1746800341636269, "dur":16449, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/level8" }}
+,{ "pid":12345, "tid":6, "ts":1746800341652737, "dur":22, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/level6" }}
+,{ "pid":12345, "tid":6, "ts":1746800341652762, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1746800341652767, "dur":3314, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/level6" }}
+,{ "pid":12345, "tid":6, "ts":1746800341656094, "dur":11, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/level2" }}
+,{ "pid":12345, "tid":6, "ts":1746800341656108, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1746800341656113, "dur":2124, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/level2" }}
+,{ "pid":12345, "tid":6, "ts":1746800341658250, "dur":14, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/level0" }}
+,{ "pid":12345, "tid":6, "ts":1746800341658266, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1746800341658271, "dur":2585, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/level0" }}
+,{ "pid":12345, "tid":6, "ts":1746800341660873, "dur":15, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/globalgamemanagers" }}
+,{ "pid":12345, "tid":6, "ts":1746800341660892, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1746800341660899, "dur":1607, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/globalgamemanagers" }}
+,{ "pid":12345, "tid":6, "ts":1746800341662526, "dur":760068, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1746800339666221, "dur":0, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1746800339666221, "dur":3262, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1746800339669483, "dur":159, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":7, "ts":1746800339669678, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1746800339681313, "dur":2964, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":7, "ts":1746800339684363, "dur":527, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":7, "ts":1746800339684895, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1746800339684903, "dur":2619, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":7, "ts":1746800339687593, "dur":15470, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":7, "ts":1746800339703083, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1746800339703094, "dur":1211, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":7, "ts":1746800339704378, "dur":127, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":7, "ts":1746800339704509, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1746800339706074, "dur":12985, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":7, "ts":1746800339719133, "dur":48615, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.WindModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1746800339767755, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1746800339769406, "dur":1353, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.WindModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1746800339770773, "dur":75716, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.VirtualTexturingModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1746800339846497, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1746800339846507, "dur":3874, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.VirtualTexturingModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1746800339850399, "dur":224058, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1746800340074462, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1746800340074472, "dur":1715, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1746800340076202, "dur":78611, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1746800340154820, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1746800340154830, "dur":1064, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1746800340155906, "dur":84059, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.SubsystemsModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1746800340239972, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1746800340239984, "dur":1843, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.SubsystemsModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1746800340241843, "dur":43739, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1746800340285590, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1746800340285614, "dur":1065, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1746800340286691, "dur":158539, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1746800340445237, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1746800340445247, "dur":4334, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1746800340449597, "dur":96475, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1746800340546082, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1746800340546097, "dur":1560, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1746800340547673, "dur":160826, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1746800340708506, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1746800340708517, "dur":2223, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1746800340710762, "dur":599488, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":7, "ts":1746800341310257, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1746800341310276, "dur":4560, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":7, "ts":1746800341314853, "dur":121252, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":7, "ts":1746800341436113, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1746800341436164, "dur":1609, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":7, "ts":1746800341437788, "dur":980060, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/mscorlib.dll" }}
+,{ "pid":12345, "tid":7, "ts":1746800342417855, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1746800342417867, "dur":4668, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/mscorlib.dll" }}
+,{ "pid":12345, "tid":7, "ts":1746800342422553, "dur":3, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"Player" }}
+,{ "pid":12345, "tid":7, "ts":1746800342422558, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800339666211, "dur":0, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800339666211, "dur":3187, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800339669412, "dur":50943, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":8, "ts":1746800339720361, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800339720916, "dur":2240, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":8, "ts":1746800339723231, "dur":44586, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1746800339767957, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800339769372, "dur":1481, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1746800339770865, "dur":68690, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.VideoModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1746800339839569, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800339839619, "dur":1279, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.VideoModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1746800339840910, "dur":45031, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1746800339885948, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800339885958, "dur":2755, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1746800339888731, "dur":47484, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1746800339936222, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800339936232, "dur":1452, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1746800339937699, "dur":42697, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1746800339980403, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800339980415, "dur":1332, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1746800339981762, "dur":217212, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1746800340198980, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800340198990, "dur":4186, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1746800340203190, "dur":53717, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1746800340256913, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800340256923, "dur":1256, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1746800340258196, "dur":82875, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1746800340341079, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800340341092, "dur":1750, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1746800340342859, "dur":51685, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1746800340394555, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800340394572, "dur":1335, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1746800340395925, "dur":186799, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1746800340582765, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800340582776, "dur":1889, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1746800340584681, "dur":61228, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1746800340645916, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800340645928, "dur":4276, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1746800340650217, "dur":240630, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":8, "ts":1746800340890856, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800340890869, "dur":1689, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":8, "ts":1746800340892575, "dur":440659, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.Security.dll" }}
+,{ "pid":12345, "tid":8, "ts":1746800341333243, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800341333255, "dur":2568, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.Security.dll" }}
+,{ "pid":12345, "tid":8, "ts":1746800341335843, "dur":270078, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.Core.dll" }}
+,{ "pid":12345, "tid":8, "ts":1746800341605929, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800341605940, "dur":3760, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Managed/System.Core.dll" }}
+,{ "pid":12345, "tid":8, "ts":1746800341609719, "dur":21, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/Resources/unity_builtin_extra" }}
+,{ "pid":12345, "tid":8, "ts":1746800341609743, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800341609765, "dur":1656, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/Resources/unity_builtin_extra" }}
+,{ "pid":12345, "tid":8, "ts":1746800341611442, "dur":15, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets9.assets" }}
+,{ "pid":12345, "tid":8, "ts":1746800341611460, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800341611467, "dur":1290, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets9.assets" }}
+,{ "pid":12345, "tid":8, "ts":1746800341612772, "dur":14, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets8.assets" }}
+,{ "pid":12345, "tid":8, "ts":1746800341612789, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800341612795, "dur":1128, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets8.assets" }}
+,{ "pid":12345, "tid":8, "ts":1746800341613941, "dur":14, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets7.assets" }}
+,{ "pid":12345, "tid":8, "ts":1746800341613958, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800341613964, "dur":2452, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets7.assets" }}
+,{ "pid":12345, "tid":8, "ts":1746800341616435, "dur":14, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets6.assets" }}
+,{ "pid":12345, "tid":8, "ts":1746800341616452, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800341616459, "dur":5995, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets6.assets" }}
+,{ "pid":12345, "tid":8, "ts":1746800341622471, "dur":15, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets5.resource" }}
+,{ "pid":12345, "tid":8, "ts":1746800341622489, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800341622497, "dur":2087, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets5.resource" }}
+,{ "pid":12345, "tid":8, "ts":1746800341624596, "dur":13, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets4.assets.resS" }}
+,{ "pid":12345, "tid":8, "ts":1746800341624612, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800341624618, "dur":2028, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets4.assets.resS" }}
+,{ "pid":12345, "tid":8, "ts":1746800341626666, "dur":16, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets4.assets" }}
+,{ "pid":12345, "tid":8, "ts":1746800341626685, "dur":2, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800341626728, "dur":1637, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets4.assets" }}
+,{ "pid":12345, "tid":8, "ts":1746800341628384, "dur":15, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets3.resource" }}
+,{ "pid":12345, "tid":8, "ts":1746800341628403, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800341628410, "dur":1663, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets3.resource" }}
+,{ "pid":12345, "tid":8, "ts":1746800341630087, "dur":12, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets2.assets" }}
+,{ "pid":12345, "tid":8, "ts":1746800341630101, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800341630107, "dur":993, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets2.assets" }}
+,{ "pid":12345, "tid":8, "ts":1746800341631118, "dur":401, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets10.assets" }}
+,{ "pid":12345, "tid":8, "ts":1746800341631523, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800341631529, "dur":1137, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets10.assets" }}
+,{ "pid":12345, "tid":8, "ts":1746800341632681, "dur":15, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets1.assets" }}
+,{ "pid":12345, "tid":8, "ts":1746800341632700, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800341632756, "dur":1086, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/sharedassets1.assets" }}
+,{ "pid":12345, "tid":8, "ts":1746800341633856, "dur":123, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/ScriptingAssemblies.json" }}
+,{ "pid":12345, "tid":8, "ts":1746800341633982, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800341633988, "dur":1363, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/ScriptingAssemblies.json" }}
+,{ "pid":12345, "tid":8, "ts":1746800341635367, "dur":15373, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/RuntimeInitializeOnLoads.json" }}
+,{ "pid":12345, "tid":8, "ts":1746800341650748, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800341650759, "dur":1839, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/RuntimeInitializeOnLoads.json" }}
+,{ "pid":12345, "tid":8, "ts":1746800341652616, "dur":15, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/level7" }}
+,{ "pid":12345, "tid":8, "ts":1746800341652634, "dur":0, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800341652640, "dur":2836, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/level7" }}
+,{ "pid":12345, "tid":8, "ts":1746800341655493, "dur":12, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/level3" }}
+,{ "pid":12345, "tid":8, "ts":1746800341655508, "dur":3, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800341655516, "dur":2270, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/level3" }}
+,{ "pid":12345, "tid":8, "ts":1746800341657805, "dur":13, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles D:/project game/File_Build/Super Mario Bros Clone_Data/level10" }}
+,{ "pid":12345, "tid":8, "ts":1746800341657821, "dur":1, "ph":"X", "name": "StoreTimestampsOfNonGeneratedInputFiles",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1746800341657828, "dur":3441, "ph":"X", "name": "CopyFiles",  "args": { "detail":"D:/project game/File_Build/Super Mario Bros Clone_Data/level10" }}
+,{ "pid":12345, "tid":8, "ts":1746800341661284, "dur":761356, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1746800342430114, "dur":3120, "ph":"X", "name": "ProfilerWriteOutput" }
+,{ "pid": 0, "tid": 1, "ts": 1746800342462119, "dur": 14539, "ph": "X", "name": "backend_profiler1.traceevents", "args": {} },
+{ "pid": 0, "tid": 1, "ts": 1746800342461179, "dur": 15582, "ph": "X", "name": "Write chrome-trace events", "args": {} },
